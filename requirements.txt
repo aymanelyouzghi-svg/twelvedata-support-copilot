@@ -1,0 +1,2 @@
+# Only needed for Claude-written replies (ANTHROPIC_API_KEY). Offline mode uses the standard library only.
+anthropic>=0.40
